@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Ishku 💕</title>
+    
+    <!--
+    ═══════════════════════════════════════════════════════════════
+    GIF FILES NOT LOADING? DOWNLOAD THEM LOCALLY!
+    
+    1. Go to these Tenor links and download each GIF:
+       - https://tenor.com/view/kiss-gif-13874597465072197683 → Save as "gif1.gif" (main kiss)
+       - https://tenor.com/view/bubu-dudu-bubu-dudu-duddu-gif-9684480738950549608 → Save as "gif2.gif"
+       - https://tenor.com/view/bubu-dudu-gif-2972827856134174678 → Save as "gif3.gif"
+       - https://tenor.com/view/dudu-touching-bubu-couples-in-love-couple-lovely-gif-17997618986059558610 → Save as "gif4.gif"
+       - https://tenor.com/view/baby-cute-playing-stomp-feet-gif-15499049 → Save as "gif5.gif"
+       - https://tenor.com/view/lilia-model-usa-lilia-model-baby-saying-hi-hi-baby-hai-baby-gif-17722904517392956750 → Save as "gif6.gif"
+       - https://tenor.com/view/tamil-chat-star-chat-startamilchat-star-tamil-chat-starchat-gif-8259741248447101159 → Save as "celebrate.gif"
+       - https://tenor.com/view/startamilchat-sanjay-chat-star-chat-star-tamil-chat-tamil-chat-gif-9439946024874165662 → Save as "gallery.gif"
+       - https://tenor.com/view/dudu-bubu-camping-dudu-bubu-cute-funny-gif-16580454341644875476 → Save as "letter.gif"
+    
+    2. Put all GIFs in the same folder as this HTML file
+    
+    3. Your 6 photos: photo1.jpg through photo6.jpg
+    
+    ALL FILES IN ONE FOLDER - DONE!
+    ═══════════════════════════════════════════════════════════════
+    -->
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 25%, #ff6b9d 50%, #c06c84 75%, #6c5b7b 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            color: white;
+            min-height: 100vh;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        /* Floating Hearts Background */
+        .heart-bg {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        
+        .floating-heart {
+            position: absolute;
+            font-size: 30px;
+            opacity: 0.3;
+            animation: floatUp 15s infinite ease-in;
+        }
+        
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.3;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        /* Container */
+        .container {
+            position: relative;
+            z-index: 10;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        /* Card Styles */
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transform: rotate(45deg);
+            animation: shine 3s infinite;
+        }
+        
+        @keyframes shine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+        
+        /* Stage 1: Opening */
+        .stage-1 {
+            display: block;
+        }
+        
+        .stage-1 h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            background: linear-gradient(135deg, #ff6b6b, #ff8e53, #ff6b9d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .stage-1 .cute-img {
+            width: 300px;
+            height: 300px;
+            border-radius: 20px;
+            object-fit: cover;
+            margin: 30px auto;
+            display: block;
+            border: 5px solid white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            animation: pulse 2s infinite;
+            background: white;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+        
+        .stage-1 p {
+            font-size: 1.5rem;
+            color: #ff6b6b;
+            font-weight: 600;
+            margin: 30px 0;
+        }
+        
+        /* Buttons */
+        .button-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-yes {
+            background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+            color: white;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+            animation: wiggle 0.5s infinite;
+        }
+        
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+        
+        .btn-yes:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.6);
+        }
+        
+        .btn-no {
+            background: #ccc;
+            color: #666;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-no:hover {
+            background: #bbb;
+        }
+        
+        /* Stage 2: Gallery */
+        .stage-2 {
+            display: none;
+        }
+        
+        .stage-2 h2 {
+            font-family: 'Pacifico', cursive;
+            font-size: 2.5rem;
+            color: #ff6b6b;
+            margin-bottom: 30px;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+            max-height: 400px;
+            overflow-y: auto;
+            padding: 10px;
+        }
+        
+        .gallery-grid::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .gallery-grid::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        
+        .gallery-grid::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+            border-radius: 10px;
+        }
+        
+        .gallery-item {
+            position: relative;
+            aspect-ratio: 1;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #ff6b6b20, #ff8e5320);
+            border: 2px dashed #ff6b6b;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-placeholder:hover {
+            background: linear-gradient(135deg, #ff6b6b30, #ff8e5330);
+        }
+        
+        .gallery-placeholder span {
+            font-size: 3rem;
+            color: #ff6b6b;
+            margin-bottom: 10px;
+        }
+        
+        .gallery-placeholder p {
+            color: #ff6b6b;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .upload-input {
+            display: none;
+        }
+        
+        /* Stage 3: Message */
+        .stage-3 {
+            display: none;
+        }
+        
+        .stage-3 h2 {
+            font-family: 'Pacifico', cursive;
+            font-size: 2.5rem;
+            color: #ff6b6b;
+            margin-bottom: 20px;
+        }
+        
+        .love-letter {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 20px 0;
+            box-shadow: inset 0 0 20px rgba(255, 107, 107, 0.1);
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        
+        .love-letter p {
+            color: #333;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+        .signature {
+            font-family: 'Pacifico', cursive;
+            font-size: 1.8rem;
+            color: #ff6b6b;
+            margin-top: 20px;
+            text-align: right;
+        }
+        
+        /* Confetti */
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: #ff6b6b;
+            position: fixed;
+            top: -10px;
+            z-index: 9999;
+            animation: confettiFall 3s linear forwards;
+        }
+        
+        @keyframes confettiFall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        /* Modal for Full Image */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 10000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .modal.active {
+            display: flex;
+        }
+        
+        .modal img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 3rem;
+            color: white;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.2);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .modal-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+        
+        /* Continue Button */
+        .btn-continue {
+            background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+            color: white;
+            margin-top: 30px;
+        }
+        
+        .btn-continue:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.6);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .card {
+                padding: 30px 20px;
+            }
+            
+            .stage-1 h1 {
+                font-size: 2rem;
+            }
+            
+            .btn {
+                padding: 12px 30px;
+                font-size: 1rem;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+                gap: 10px;
+            }
+        }
+        
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bgMusic" autoplay loop>
+        <source src="aud.mp3" type="audio/mpeg">
+    </audio>
+    <!-- Floating Hearts Background -->
+    <div class="heart-bg" id="heartBg"></div>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <div class="card">
+            <!-- Stage 1: The Question -->
+            <div class="stage-1" id="stage1">
+                <h1>Hey Ishku! 💕</h1>
+                <img src="gif1.gif" alt="Cute" class="cute-img" id="mainGif">
+                <p>Will you be my Valentine? 💖</p>
+                <div class="button-container">
+                    <button class="btn btn-yes" id="btnYes">YES! 💕</button>
+                    <button class="btn btn-no" id="btnNo">No</button>
+                </div>
+            </div>
+            
+            <!-- Stage 2: Photo Gallery -->
+            <div class="stage-2" id="stage2">
+                <img src="gallery.gif" alt="Celebration" style="width: 220px; height: 220px; border-radius: 20px; margin: 0 auto 20px; display: block; border: 5px solid white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); background: white;">
+                <h2>you be youooo 📸</h2>
+                <p style="color: #ff6b6b; font-weight: 600; margin-bottom: 20px;">My favorite pictures in my Gallary!</p>
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Your photos go here - just save them as photo1.jpg, photo2.jpg, etc in the same folder -->
+                    <div class="gallery-item">
+                        <img src="photo1.jpg" alt="Us" onclick="openModal('photo1.jpg')">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photo2.jpg" alt="Us" onclick="openModal('photo2.jpg')">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photo3.jpg" alt="Us" onclick="openModal('photo3.jpg')">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photo4.jpg" alt="Us" onclick="openModal('photo4.jpg')">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photo5.jpg" alt="Us" onclick="openModal('photo5.jpg')">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photo6.jpg" alt="Us" onclick="openModal('photo6.jpg')">
+                    </div>
+                </div>
+                <button class="btn btn-continue" id="btnContinue">Click me Pichkari →</button>
+            </div>
+            
+            <!-- Stage 3: Love Letter -->
+            <div class="stage-3" id="stage3">
+                <img src="letter.gif" alt="Love" style="width: 200px; height: 200px; border-radius: 20px; margin: 0 auto 20px; display: block; border: 5px solid white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); background: white;">
+                <h2>For You, Ishku 💌</h2>
+                <div class="love-letter">
+                    <p>To Ishku & Pishku, 💕</p>
+                    <p>Aap thode pagal ho ya jada????? 🤪 pata nhi lkin ho to... kuki Every moment with you feels like a dream I never want to wake up from. 💭✨</p>
+                    <p>You make every single day brighter just by being you. Your smile 😊, your laugh 😂, the way you talk 💬, walk 🚶‍♀️, eat 🍕, sleep 😴, cry 😢 - everything about you is absolutely amazing. 🌟</p>
+                    <p>This Valentine's Day, I just want you to know how incredibly lucky I feel to have you in my life. Pta nhi aap mere Valentine ho ya nhi 💝 - but you're my best friend 👯, and my favorite person ever. 🥰</p>
+                    <p>Thank you for being you, for making me apne jesa 🫶, for being there through every gossip. ☕️💬</p>
+                    <p>Happy Valentine's Day, My Ishku! 💕🎉💖</p>
+                    <p class="signature">— Your Kachori 🥟💛</p>
+                </div>
+                <button class="btn btn-continue" onclick="location.reload()">Gehra hua?</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Image Modal -->
+    <div class="modal" id="imageModal">
+        <span class="modal-close" onclick="closeModal()">×</span>
+        <img id="modalImage" src="" alt="Full View">
+    </div>
+    
+    <script>
+        // Background music - play after user interaction
+        const bgMusic = document.getElementById('bgMusic');
+        bgMusic.volume = 0.5; // Set volume to 50%
+        
+        // Try to play immediately
+        bgMusic.play().catch(() => {
+            // If autoplay is blocked, play on first click
+            document.addEventListener('click', function playMusic() {
+                bgMusic.play();
+                document.removeEventListener('click', playMusic);
+            }, { once: true });
+        });
+        // Generate floating hearts
+        const heartBg = document.getElementById('heartBg');
+        const heartEmojis = ['❤️', '💕', '💖', '💗', '💓', '💝'];
+        
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'floating-heart';
+            heart.textContent = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = (Math.random() * 5 + 10) + 's';
+            heart.style.animationDelay = Math.random() * 5 + 's';
+            heartBg.appendChild(heart);
+            
+            setTimeout(() => heart.remove(), 15000);
+        }
+        
+        // Create hearts continuously
+        setInterval(createFloatingHeart, 500);
+        for (let i = 0; i < 15; i++) {
+            createFloatingHeart();
+        }
+        
+        // Stage 1: Yes/No buttons
+        const btnYes = document.getElementById('btnYes');
+        const btnNo = document.getElementById('btnNo');
+        const stage1 = document.getElementById('stage1');
+        const stage2 = document.getElementById('stage2');
+        const stage3 = document.getElementById('stage3');
+        
+        let noClickCount = 0;
+        const noMessages = [
+            "Are you sure? 🥺",
+            "Really? 💔",
+            "Think again! 😭",
+            "Please? 🙏",
+            "Come on! 😢",
+            "Don't break my heart! 💔",
+            "Last chance! 😰",
+            "Nooo! 😭😭",
+            "I'm gonna cry! 😢",
+            "Pretty please? 🥺"
+        ];
+        
+        // Different GIFs based on No clicks - Download these from the links above!
+        const sadGifs = [
+            "gif1.gif",  // main - kiss
+            "gif2.gif",  // sad1
+            "gif3.gif",  // sad2 - cheek pinch
+            "gif4.gif",  // sad3
+            "gif5.gif",  // sad4 - baby
+            "gif6.gif"   // sad5 - baby hi
+        ];
+        
+        const mainGif = document.getElementById('mainGif');
+        
+        btnNo.addEventListener('click', function() {
+            noClickCount++;
+            
+            // Change button text
+            if (noClickCount <= noMessages.length) {
+                btnNo.textContent = noMessages[noClickCount - 1];
+            }
+            
+            // Change to sadder GIF
+            if (noClickCount < sadGifs.length) {
+                mainGif.src = sadGifs[noClickCount];
+                mainGif.style.animation = 'shake 0.5s';
+                setTimeout(() => mainGif.style.animation = 'pulse 2s infinite', 500);
+            }
+            
+            // Shrink No button
+            const noScale = Math.max(0.4, 1 - noClickCount * 0.15);
+            btnNo.style.transform = `scale(${noScale})`;
+            
+            // Grow Yes button
+            const yesScale = 1 + noClickCount * 0.3;
+            btnYes.style.transform = `scale(${yesScale})`;
+            
+            // Make No button harder to click
+            if (noClickCount > 3) {
+                btnNo.style.position = 'relative';
+                const randomX = (Math.random() - 0.5) * 100;
+                const randomY = (Math.random() - 0.5) * 100;
+                btnNo.style.left = randomX + 'px';
+                btnNo.style.top = randomY + 'px';
+            }
+        });
+        
+        btnYes.addEventListener('click', function() {
+            bgMusic.play(); // Force play music
+            // Change to celebration GIF
+            mainGif.src = "celebrate.gif";
+            mainGif.style.animation = 'bounce 1s infinite';
+            
+            // Create confetti
+            createConfetti();
+            
+            // Play celebration animation
+            btnYes.style.animation = 'none';
+            btnYes.textContent = 'YAY! 🎉';
+            
+            setTimeout(() => {
+                stage1.style.display = 'none';
+                stage2.style.display = 'block';
+            }, 1500);
+        });
+        
+        // Confetti explosion
+        function createConfetti() {
+            const colors = ['#ff6b6b', '#ff8e53', '#ff6b9d', '#ffd93d', '#6bcf7f'];
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.width = (Math.random() * 10 + 5) + 'px';
+                    confetti.style.height = confetti.style.width;
+                    confetti.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 3000);
+                }, i * 20);
+            }
+        }
+        
+        // Continue to stage 3
+        document.getElementById('btnContinue').addEventListener('click', function() {
+            stage2.style.display = 'none';
+            stage3.style.display = 'block';
+            createConfetti();
+        });
+        
+        // Image modal
+        const imageModal = document.getElementById('imageModal');
+        const modalImage = document.getElementById('modalImage');
+        
+        function openModal(src) {
+            modalImage.src = src;
+            imageModal.classList.add('active');
+        }
+        
+        function closeModal() {
+            imageModal.classList.remove('active');
+        }
+        
+        imageModal.addEventListener('click', function(e) {
+            if (e.target === imageModal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
